@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.Post {
+    width: 600px;
+    margin: auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-left,
+.header-right {
+    display: flex;
+    align-items: center;
+}
+
+.iconos {
+    font-size: 50px;
+    margin: 10px;
+}
+
+.content {
+    width: 600px;
+    margin: auto;
+    margin-top: 10px;
+}
+
+.image {
+    display: flex;
+    justify-content: space-between;
+}
+
+.Footer {
+    width: 600px;
+    margin: auto;
+    margin-top: 10px;
+    }
+
+.Footer-icons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.parrafo {
+    margin-top: 10px;
+    font-size: 15px;
+    font-family: 'Open Sans', sans-serif;
+}
+
