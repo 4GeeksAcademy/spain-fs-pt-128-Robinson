@@ -3,9 +3,15 @@
     padding: 0;
 }
 
-.Post {
+.container {
     width: 600px;
     margin: auto;
+    padding: 20px;
+}
+
+.Post {
+    width: 100%;
+    margin: 10px auto;
 }
 
 .header {
@@ -20,14 +26,16 @@
 }
 
 .iconos {
-    font-size: 50px;
-    margin: 10px;
+    font-size: 40px;
+    margin: auto;
+}
 }
 
 .content {
-    width: 600px;
-    margin: auto;
+    width: 100%;
+    margin: 10px auto;
     margin-top: 10px;
+
 }
 
 .image {
@@ -36,10 +44,10 @@
 }
 
 .Footer {
-    width: 600px;
-    margin: auto;
+    width: 100%;
+    margin: 10px auto;
     margin-top: 10px;
-    }
+}
 
 .Footer-icons {
     display: flex;
@@ -47,8 +55,7 @@
 }
 
 .parrafo {
-    margin-top: 10px;
+    margin: 10px;
     font-size: 15px;
     font-family: 'Open Sans', sans-serif;
 }
-
